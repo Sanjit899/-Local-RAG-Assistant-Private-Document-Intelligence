@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI RAG Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <aside class="sidebar">
+            <h3>Chat History</h3>
+            <div id="historyList" class="history-list">
+                </div>
+        </aside>
+
+        <div class="container">
+            <header>
+                <h1>RAG Assistant</h1>
+                <div class="upload-section">
+                    <input type="file" id="fileInput" accept=".pdf">
+                    <button onclick="uploadFile()" id="uploadBtn">Upload PDF</button>
+                </div>
+            </header>
+
+            <div id="chatBox" class="chat-box">
+                <div class="message bot">Hello! Upload a PDF to begin.</div>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="queryInput" placeholder="Ask a question...">
+                <button onclick="sendQuery()" id="sendBtn">Send</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
